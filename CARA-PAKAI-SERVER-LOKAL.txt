@@ -1,0 +1,29 @@
+================================================================
+PANDUAN CEPAT SERVER LOKAL 1-KLIK — SIM-LPJ SMKN KIARAPEDES
+================================================================
+
+1. INSTAL NODE.JS (CUKUP 1 KALI SAJA SEUMUR HIDUP LAPTOP):
+   - Unduh Node.js versi LTS (tombol hijau) di: https://nodejs.org
+   - Instal seperti biasa (klik Next -> Install -> Finish).
+
+2. JALANKAN SERVER DENGAN 1 KLIK:
+   - Di Windows : Klik 2x file "MULAI-SERVER-LOKAL.bat"
+   - Di Mac     : Klik 2x file "MULAI-SERVER-LOKAL.command"
+   - Saat pertama kali dijalankan, tunggu 1-2 menit untuk penyiapan
+     otomatis. Setelah itu browser akan otomatis terbuka ke:
+     http://localhost:3000
+
+3. CARA BERBAGI LINK KE TIM (BENDAHARA / KEPSEK / KETUA) DALAM 1 WI-FI:
+   - Lihat baris "Link tim satu Wi-Fi/LAN : http://192.168.x.x:3000"
+     yang muncul di jendela hitam server (atau di menu Pengaturan).
+   - Bagikan link http://192.168.x.x:3000 tersebut ke laptop/HP tim
+     yang terhubung ke Wi-Fi sekolah yang sama.
+   - Siapa pun yang memiliki link tersebut dapat langsung mengakses
+     portal dan masuk dengan akun masing-masing.
+
+4. MEMULIHKAN DATA DARI ONLINE KE SERVER LOKAL:
+   - Saat membuka http://localhost:3000 pertama kali, unggah file
+     cadangan .JSON Anda atau klik "Pulihkan dari Google Drive".
+   - Semua data tersimpan permanen di folder "data/" pada hard disk
+     laptop ini dan 100% gratis selamanya tanpa batas waktu.
+================================================================

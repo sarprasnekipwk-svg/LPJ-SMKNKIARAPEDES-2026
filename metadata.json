@@ -1,0 +1,6 @@
+{
+  "name": "SIM-LPJ Revitalisasi SMKN Kiarapedes 2026",
+  "description": "Aplikasi pelaporan keuangan LPJ Revitalisasi SMKN Kiarapedes Tahun 2026 dengan perhitungan pajak real-time (PPN, PPh 21, 22, 23), buku kas harian & bulanan, rincian pembelian material, dan kwitansi siap cetak.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
